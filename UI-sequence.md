@@ -2,4 +2,5 @@
 1) Составление меню когда пользователь не авторизован (Аноним). 
 ![](https://pp.userapi.com/c840420/v840420278/21d8c/DtNelpx18eo.jpg)
 2) Составление меню когда пользователь авторизовался. 
-![](https://pp.userapi.com/c840420/v840420278/21d96/9cJdspdLAI4.jpg)
+![](https://pp.userapi.com/c639626/v639626278/5e3e2/1ftI7_ec3uo.jpg)
+![](https://pp.userapi.com/c639626/v639626278/5e3eb/V-RSpTAjIIU.jpg)
