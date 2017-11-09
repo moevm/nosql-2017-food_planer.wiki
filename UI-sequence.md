@@ -1,5 +1,5 @@
 Последовательность действий. 
 1) Составление меню когда пользователь не авторизован (Аноним). 
-https://pp.userapi.com/c840420/v840420278/21d8c/DtNelpx18eo.jpg
+![](https://pp.userapi.com/c840420/v840420278/21d8c/DtNelpx18eo.jpg)
 2) Составление меню когда пользователь авторизовался. 
-https://pp.userapi.com/c840420/v840420278/21d96/9cJdspdLAI4.jpg
+![](https://pp.userapi.com/c840420/v840420278/21d96/9cJdspdLAI4.jpg)
