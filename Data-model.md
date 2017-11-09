@@ -35,3 +35,47 @@
     password: "PASSWORD"
 }
 ```
+### Пример уже существующих данных в MongoDB:
+```
+{
+    "_id" : ObjectId("5a036851e972795b09ec49de"),
+    "name" : "Плов",
+    "cuisine" : "Узебкистан",
+    "description" : "Лучшая пища на планете. Еда богов. Пловец от узбеков с говядиной и вы захотите жить еще больше.",
+    "cost" : 400,
+    "cookingTime" : "25 минут",
+    "calories" : 500,
+    "type" : "ужин",
+    "nutrition" : [ 
+        {
+            "proteins" : 65,
+            "fats" : 78,
+            "carbohydrates" : 120
+        }
+    ],
+    "ingredients" : [ 
+        {
+            "name" : "Рис",
+            "amount" : 1
+        }, 
+        {
+            "name" : "Лук",
+            "amount" : 2
+        }
+    ],
+    "steps" : [ 
+        {
+            "step_number" : 1,
+            "description" : "Засыпать риса."
+        }, 
+        {
+            "step_number" : 2,
+            "description" : "Добавить лука."
+        }, 
+        {
+            "step_number" : 3,
+            "description" : "Поставить варить на 20 минут."
+        }
+    ]
+}
+```
