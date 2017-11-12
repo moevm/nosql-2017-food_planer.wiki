@@ -12,6 +12,7 @@
     cost: "COST",
     cooking_time: "COOKING TIME",
     calories: "CALORIES",
+    type: "TYPE",
     nutrition: [{
             proteins: "PROTEINS",
             fats: "FATS",
