@@ -20,7 +20,8 @@
     }],
     ingredients: [{
             name: "NAME",
-            amount: "AMOUNT"
+            amount: "AMOUNT",
+            units: "UNITS"
     }, ...],
     steps: [{
             step_number: "STEP NUMBER",
@@ -57,11 +58,13 @@
     "ingredients" : [ 
         {
             "name" : "Рис",
-            "amount" : 1
+            "amount" : 500,
+            "units" : "грамм"
         }, 
         {
             "name" : "Лук",
-            "amount" : 2
+            "amount" : 2,
+            "units" : "штуки"
         }
     ],
     "steps" : [ 
