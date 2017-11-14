@@ -266,7 +266,7 @@
     "cost" : 330,
     "cookingTime" : "1 час 5 минут",
     "calories" : 3489,
-    "type" : "завтрак",
+    "type" : "обед",
     "nutrition" : [ 
         {
             "proteins" : 116,
