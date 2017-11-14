@@ -91,5 +91,8 @@ Ingredients = 2 Int + 1 String.
 Recipes = 3 Int + 5 String + Steps * n1 + Nutrition * 1 + Ingredients * n2 =>
 Recipes = 3 Int + 5 String + (2 Int + 1 String) * n1 + 4 Int + (2 Int + 1 String) * n2.
 Предположим, что среднее число Steps для каждого рецепта будет равно 5, а среднее число Ingredients - 5.
-Тогда суммарный объем памяти во всех таблицах для одного рецепта = 3 Int + 5 String + (2 Int + 1 String) * 5 + 4 Int + (2 Int + 1 String) * 5 = 3 Int + 5 String + 10 Int + 5 String + 4 Int + 10 Int + 5 String = 27 Int + 15 String.
+Тогда суммарный объем памяти во всех таблицах для одного рецепта:
+3 Int + 5 String + (2 Int + 1 String) * 5 + 4 Int + (2 Int + 1 String) * 5
+= 3 Int + 5 String + 10 Int + 5 String + 4 Int + 10 Int + 5 String
+= 27 Int + 15 String.
 ```
