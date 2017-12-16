@@ -2365,3 +2365,25 @@
     ]
 }
 ```
+Заготовка для динамического преобразования типов веса к одному формату.
+            public String getGrammsOfIngredients(int amount, String units) {
+            String lowUnit = units.toLowerCase();
+            /*if(lowUnit.contains("штук") || lowUnit.contains("грамм") ||
+                    lowUnit.contains("штук") || lowUnit.contains("щепот")
+                    || lowUnit.contains("пуч") || lowUnit.contains("голов") || lowUnit.contains("зубч")) {
+                return units;
+            } else */
+            if(contains("(столв\S\S\sлож(\S)*)|(ст.(\s)?л.)", lowUnit, 0)) {
+                return ("ст. л.");
+            } else if(contains("(чайн\S\S\sлож(\S)*)|(ч.(\s)?л.)", lowUnit, 0)) {
+                return ("ст. л.");
+            } else {
+                return units;
+            }
+        }
+        boolean contains(String pattern, String text, Integer fromIndex){
+            if(fromIndex != null && fromIndex < text.length())
+                return Pattern.compile(pattern).matcher(text).find();
+
+            return Pattern.compile(pattern).matcher(text).find();
+        }
